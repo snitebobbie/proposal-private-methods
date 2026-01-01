@@ -12,7 +12,7 @@
     "build": "ecmarkup spec.html out/index.html"
   },
   "dependencies": {
-    "ecmarkup": "^3.12.0",
+    "ecmarkup": "^22.0.0",
     "mkdirp": "^0.5.1"
   },
   "devDependencies": {
